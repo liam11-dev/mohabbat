@@ -1,0 +1,41 @@
+{
+  "prefix": "!",
+  "botName": "Mohabbat",
+  "xpMin": 15,
+  "xpMax": 25,
+  "xpCooldownSeconds": 60,
+  "baseXP": 100,
+  "xpPerLevel": 50,
+  "levelUpChannelId": "1573767456152092902",
+  "levelUpMessage": "🎉 Congratulations {user}! You reached Level {level}!",
+  "embedColor": "#9B59FF",
+  "rewards": {
+    "1": "1579810763327930509",
+    "5": "1579811345480679474",
+    "10": "1579811519812599808",
+    "15": "1579811558056263740",
+    "20": "1579811766840594482"
+  },
+  "colorRoles": [
+    {
+      "emoji": "<a:stub_red_butterfly:1580671174671728661>",
+      "roleId": "1580662628311896074"
+    },
+    {
+      "emoji": "<a:Butterfly_Blue:1580671606802612464>",
+      "roleId": "1580662761828909276"
+    },
+    {
+      "emoji": "<a:stub_green_butterflyholo:1580671437100949675>",
+      "roleId": "1580662764848939078"
+    },
+    {
+      "emoji": "<a:stub_Butterfly_Yellow:1580671257240805516>",
+      "roleId": "1580663080260468786"
+    }
+  ],
+  "colorPanelMessageId": "1580678459921924129",
+  "colorPanelChannelId": "1580678423679082617",
+  "colorPanelTitle": "🎨 Choose Your Color Role",
+  "colorPanelDescription": "React below to select your color role.\nYou can have only ONE color role at a time."
+}
